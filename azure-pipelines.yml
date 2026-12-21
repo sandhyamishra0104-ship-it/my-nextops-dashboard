@@ -23,7 +23,7 @@ stages:
     - task: PublishBuildArtifacts@1
       displayName: Publish Build Artifacts
       inputs:
-        PathtoPublish: '$(Build.SourceDirectory)'
+        PathtoPublish: '$(Build.SourceDirectory)/dist'
         ArtifactName: 'nextops-fronted-artifact'
         publishLocation: 'Container'
 
