@@ -19,4 +19,11 @@ stages:
       inputs:
         targetType: 'inline'
         script: 'npm run build'
+      
+    - task: PublishBuildArtifacts@1
+      displayName: Publish Build Artifacts
+      inputs:
+        PathtoPublish: '$(Build.SourceDirectory)'
+        ArtifactName: 'nextops-fronted-artifact'
+        publishLocation: 'Container'
 
