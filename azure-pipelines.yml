@@ -13,3 +13,10 @@ stages:
       inputs:
         targetType: 'inline'
         script: 'npm install'
+    
+    - task: PowerShell@2
+      displayName: Build Artifacts
+      inputs:
+        targetType: 'inline'
+        script: 'npm run build'
+
