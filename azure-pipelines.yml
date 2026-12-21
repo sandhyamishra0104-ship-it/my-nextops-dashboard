@@ -45,7 +45,7 @@ stages:
       displayName: Copyfile Over VM
       inputs:
         sshEndpoint: 'nextops-dev'
-        sourceFolder: '$(System.ArtifactsDirectory)'
+        sourceFolder: '$(System.ArtifactsDirectory)/nextops-fronted-artifacts'
         contents: '**'
         targetFolder: '/home/azureuser/nextops-fronted-artifacts'
         readyTimeout: '20000'
