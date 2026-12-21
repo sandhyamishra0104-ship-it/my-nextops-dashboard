@@ -1,0 +1,15 @@
+trigger: none
+pool: san-agent-october
+
+stages:
+- stage: build
+  displayName: Build Stage
+  jobs:
+  - job: build
+    displayName: Build 
+    steps:
+    - task: PowerShell@2
+      displayName: Install Dependency
+      inputs:
+        targetType: 'inline'
+        script: 'npm install'
